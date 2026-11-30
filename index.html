@@ -1,0 +1,58 @@
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Espacio 3-Esfera navideña</title>
+  <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
+</head>
+<body>
+  <a-scene>
+    <!-- Cielo beige y plano gris claro-->
+    <a-sky color="#FFF8E7"></a-sky>
+    <a-plane position="0 0 -4" rotation="-90 0 0" width="20" height="20" color="#D3D3D3"></a-plane>
+
+    <!-- Modelado propio: esfera -->
+    <a-entity gltf-model="esfera1.glb" position="0 0 -4" rotation="0 0 0" scale="1 1 1"></a-entity>
+
+    <!-- Conos chicos verdes de cada lado en el plano -->
+    <a-cone position="-1.8 0.225 -3.3" radius-bottom="0.16" radius-top="0" height="0.45" color="#2E7D32"></a-cone>
+    <a-cone position="-2.1 0.225 -4.1" radius-bottom="0.16" radius-top="0" height="0.45" color="#2E7D32"></a-cone>
+    <a-cone position="-1.5 0.225 -4.9" radius-bottom="0.16" radius-top="0" height="0.45" color="#2E7D32"></a-cone>
+
+    <a-cone position="1.8 0.225 -3.3" radius-bottom="0.16" radius-top="0" height="0.45" color="#2E7D32"></a-cone>
+    <a-cone position="2.1 0.225 -4.1" radius-bottom="0.16" radius-top="0" height="0.45" color="#2E7D32"></a-cone>
+    <a-cone position="1.5 0.225 -4.9" radius-bottom="0.16" radius-top="0" height="0.45" color="#2E7D32"></a-cone>
+
+    <!-- Cilindros chicos dorados de cala lado en el plano -->
+    <a-cylinder position="-1.2 0.15 -2.8" radius="0.12" height="0.3" color="#D4AF37"></a-cylinder>
+    <a-cylinder position="-1.55 0.15 -3.6" radius="0.12" height="0.3" color="#D4AF37"></a-cylinder>
+    <a-cylinder position="-1.1 0.15 -4.5" radius="0.12" height="0.3" color="#D4AF37"></a-cylinder>
+
+    <a-cylinder position="1.2 0.15 -2.8" radius="0.12" height="0.3" color="#D4AF37"></a-cylinder>
+    <a-cylinder position="1.55 0.15 -3.6" radius="0.12" height="0.3" color="#D4AF37"></a-cylinder>
+    <a-cylinder position="1.1 0.15 -4.5" radius="0.12" height="0.3" color="#D4AF37"></a-cylinder>
+
+    <!-- Aros flotando dorados y verdes a cada lado de la esfera -->
+    <a-torus position="-1.15 1.15 -3.4" radius="0.16" radius-tubular="0.025" rotation="15 25 0" color="#D4AF37"></a-torus>
+    <a-torus position="-1.45 1.6 -3.8" radius="0.16" radius-tubular="0.025" rotation="25 35 0" color="#2E7D32"></a-torus>
+    <a-torus position="-1.05 2.0 -4.0" radius="0.16" radius-tubular="0.025" rotation="20 15 0" color="#2E7D32"></a-torus>
+    <a-torus position="-1.35 2.4 -4.4" radius="0.16" radius-tubular="0.025" rotation="35 20 0" color="#D4AF37"></a-torus>
+    <a-torus position="-0.95 2.75 -4.2" radius="0.16" radius-tubular="0.025" rotation="18 30 0" color="#2E7D32"></a-torus>
+    <a-torus position="-1.55 2.95 -4.6" radius="0.16" radius-tubular="0.025" rotation="30 15 0" color="#2E7D32"></a-torus>
+    <a-torus position="-1.05 3.35 -3.9" radius="0.16" radius-tubular="0.025" rotation="22 28 0" color="#D4AF37"></a-torus>
+    <a-torus position="-1.95 3.65 -4.8" radius="0.16" radius-tubular="0.025" rotation="28 18 0" color="#2E7D32"></a-torus>
+    <a-torus position="-0.85 3.95 -4.3" radius="0.16" radius-tubular="0.025" rotation="16 32 0" color="#2E7D32"></a-torus>
+    <a-torus position="-1.65 4.3 -5.1" radius="0.16" radius-tubular="0.025" rotation="32 24 0" color="#D4AF37"></a-torus>
+
+    <a-torus position="1.15 1.15 -3.4" radius="0.16" radius-tubular="0.025" rotation="15 -25 0" color="#D4AF37"></a-torus>
+    <a-torus position="1.45 1.6 -3.8" radius="0.16" radius-tubular="0.025" rotation="25 -35 0" color="#2E7D32"></a-torus>
+    <a-torus position="1.05 2.0 -4.0" radius="0.16" radius-tubular="0.025" rotation="20 -15 0" color="#2E7D32"></a-torus>
+    <a-torus position="1.35 2.4 -4.4" radius="0.16" radius-tubular="0.025" rotation="35 -20 0" color="#D4AF37"></a-torus>
+    <a-torus position="0.95 2.75 -4.2" radius="0.16" radius-tubular="0.025" rotation="18 -30 0" color="#2E7D32"></a-torus>
+    <a-torus position="1.55 2.95 -4.6" radius="0.16" radius-tubular="0.025" rotation="30 -15 0" color="#2E7D32"></a-torus>
+    <a-torus position="1.05 3.35 -3.9" radius="0.16" radius-tubular="0.025" rotation="22 -28 0" color="#D4AF37"></a-torus>
+    <a-torus position="1.95 3.65 -4.8" radius="0.16" radius-tubular="0.025" rotation="28 -18 0" color="#2E7D32"></a-torus>
+    <a-torus position="0.85 3.95 -4.3" radius="0.16" radius-tubular="0.025" rotation="16 -32 0" color="#2E7D32"></a-torus>
+    <a-torus position="1.65 4.3 -5.1" radius="0.16" radius-tubular="0.025" rotation="32 -24 0" color="#D4AF37"></a-torus>
+  </a-scene>
+</body>
+</html>
